@@ -1,0 +1,3 @@
+Alias: convenio
+Contraseña: 5e69466090480937
+Guarda este archivo y clave-firma.jks en privado: hacen falta para publicar actualizaciones.
