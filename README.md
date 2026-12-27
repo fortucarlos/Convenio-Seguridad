@@ -1,6 +1,6 @@
-# Convenio Seguridad
+# Seguridad Privada · Guía laboral
 
-Aplicación Android de consulta del Convenio colectivo estatal de empresas de seguridad 2026-2030, la Ley 5/2014 de Seguridad Privada, el calendario laboral 2027 y calculadoras de nómina, hora extra, vacaciones y bajas.
+Aplicación Android de consulta del Convenio colectivo estatal de empresas de seguridad 2026-2030, la Ley 5/2014 de Seguridad Privada, su Reglamento y el Estatuto de los Trabajadores, con calendario laboral 2027, cuadrantes, calculadoras de nómina, hora extra, vacaciones y bajas, y copia de seguridad de tus datos.
 
 Edición no oficial y de carácter informativo. Los textos proceden del BOE; en caso de discrepancia prevalece el texto publicado en el BOE.
 
